@@ -12,6 +12,7 @@ A small library of working rules ("skills") written by a team that builds on Sal
 | [`salesforce-ux`](skills/salesforce-ux/SKILL.md) | 19 pass/fail rules (UX-1 … UX-19) for what users see on screens, flows and pickers, plus a review checklist |
 | [`salesforce-env-promotion`](skills/salesforce-env-promotion/SKILL.md) | The release-manager role: moving metadata from dev through QA to production with preflight, drift checks, approvals and flow-activation order |
 | [`salesforce-mulesoft-integration`](skills/salesforce-mulesoft-integration/SKILL.md) | The Salesforce side of a MuleSoft integration: contracts, Named/External Credentials with mutual TLS, integration-user run-as, outbox queue, inbound client apps |
+| [`skills-librarian`](skills/skills-librarian/SKILL.md) | A fenced maintainer assistant: reads lessons and usage, proposes skill changes as diff files, scrubs before anything goes public, reviews outside pull requests as data. A human approves everything |
 | [`claude-scrum-master`](skills/claude-scrum-master/SKILL.md) | An example of a coordinator Claude session that turns requests into tickets, runs parallel AI "tracks", routes work to review and reports status |
 
 Each skill has a `references/` folder. Every skill that depends on project facts ships a `references/project-profile.template.md` with empty fields: copy it into your own repo, fill it in, and keep project facts out of the shared skill.
