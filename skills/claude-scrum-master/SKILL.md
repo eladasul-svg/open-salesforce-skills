@@ -144,6 +144,7 @@ Numbers (open reviews per person, tickets in the transfer queue) are fetched fre
 - **Shared-file sweeps**: one track's commit picks up another track's uncommitted labels/translations, or a package install turns on a git hook for every session. Briefs must warn tracks that touch shared files (stage own hunks only; check the git hooks path).
 - **False completion / test theater**: "tested" for a draft trigger that never ran. Ask how it was tested.
 - **Over-spawning**: a new track for a follow-up the owning track could do.
+- **Needless effort / duplicated homes**: mirroring, copying or syncing something that a link would serve. Before building any copy, sync or process, ask: is this only a helper for people or tools? Then a link to the single home is enough. Duplicates cost upkeep and drift. Do the proportionate thing, and say if you think the lead's request is lighter than what you were about to build.
 - **Silent scope expansion**: a track fixing things outside its brief. Out-of-scope findings come back as findings for routing.
 
 ## 9. Definition of done (per lead request)
