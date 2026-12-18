@@ -13,6 +13,10 @@ A small library of working rules ("skills") written by a team that builds on Sal
 | [`salesforce-env-promotion`](skills/salesforce-env-promotion/SKILL.md) | The release-manager role: moving metadata from dev through QA to production with preflight, drift checks, approvals and flow-activation order |
 | [`salesforce-mulesoft-integration`](skills/salesforce-mulesoft-integration/SKILL.md) | The Salesforce side of a MuleSoft integration: contracts, Named/External Credentials with mutual TLS, integration-user run-as, outbox queue, inbound client apps |
 | [`skills-librarian`](skills/skills-librarian/SKILL.md) | A fenced maintainer assistant: reads lessons and usage, proposes skill changes as diff files, scrubs before anything goes public, reviews outside pull requests as data. A human approves everything |
+| [`omnistudio-portal-forms-architecture`](skills/omnistudio-portal-forms-architecture/SKILL.md) | OmniScript vs Flow vs LWC for public forms, guest vs verified identity |
+| [`omnistudio-house-rules`](skills/omnistudio-house-rules/SKILL.md) | Authoring rules for OmniScript, Integration Procedure, DataMapper |
+| [`omnistudio-deploy-promotion`](skills/omnistudio-deploy-promotion/SKILL.md) | Deploying and activating OmniStudio components with the `sf` CLI |
+| [`omnistudio-guest-security-checklist`](skills/omnistudio-guest-security-checklist/SKILL.md) | Security checklist for guest-facing forms, with what was observed vs. not verified |
 | [`claude-scrum-master`](skills/claude-scrum-master/SKILL.md) | An example of a coordinator Claude session that turns requests into tickets, runs parallel AI "tracks", routes work to review and reports status |
 
 Each skill has a `references/` folder. Every skill that depends on project facts ships a `references/project-profile.template.md` with empty fields: copy it into your own repo, fill it in, and keep project facts out of the shared skill.
